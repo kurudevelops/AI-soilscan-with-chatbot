@@ -1,0 +1,62 @@
+concept_id,category,en,il,il_variants,fil,kne,ibl,pos,definition_en,source,status
+C001,soil,soil,daga,dagak|dagam|dagami|dagatayo,lupa,,,noun,The loose top layer of earth in which plants grow.,intents corpus,draft
+C002,soil,mud,pitak,,putik,,,noun,Wet soft soil.,author seed,draft
+C003,soil,sand,darat,,buhangin,,,noun,Loose grains of rock; sandy soil drains quickly and holds few nutrients.,author seed,draft
+C004,soil,stone,bato,,bato,,,noun,,author seed,draft
+C005,soil,fertile,nalukmeg,lukmeg,mataba,,,adjective,Rich in nutrients and able to grow healthy crops.,author seed,draft
+C006,soil,wet,nabasa,basa,basa,,,adjective,Containing water; wet soil looks darker in photos.,author seed,draft
+C007,soil,dry,namaga,maga,tuyo,,,adjective,,author seed,draft
+C008,soil,organic matter,organic matter,,organikong bagay,,,noun,Decomposed plant and animal material in soil; makes soil darker and holds water.,intents corpus,draft
+C009,soil,iron oxide,iron oxide,,,,,noun,Iron compound that gives soil a red or orange colour.,intents corpus,draft
+C010,color,color,maris,marisna,kulay,,,noun,,intents corpus,draft
+C011,color,black,nangisit,ngisit|maitit,maitim,,,adjective,Dark soil; usually high in organic matter.,intents corpus,draft
+C012,color,red,nalabaga,lumabaga|labaga|nalabbasit,mapula,,,adjective,Reddish soil; usually rich in iron oxide.,intents corpus,draft
+C013,color,white,puraw,napuraw,puti,,,adjective,,author seed,draft
+C014,nutrient,nutrient,sustansia,sustansiya,sustansya,,,noun,A substance plants need to grow.,intents corpus,draft
+C015,nutrient,NPK,NPK,,NPK,,,noun,"Nitrogen, Phosphorus and Potassium, the three main plant nutrients.",intents corpus,draft
+C016,nutrient,nitrogen,nitrogen,,nitroheno,,,noun,Nutrient for leaf and stem growth.,intents corpus,draft
+C017,nutrient,phosphorus,phosphorus,phosporus|posporus,posporo,,,noun,Nutrient for root and flower development.,intents corpus,draft
+C018,nutrient,potassium,potassium,potasium,potasyo,,,noun,Nutrient for overall plant health and disease resistance.,intents corpus,draft
+C019,level,low,nababa,baba,mababa,,,adjective,Level 0: the nutrient is deficient.,intents corpus,draft
+C020,level,high,nangato,ngato,mataas,,,adjective,Level 2: the nutrient is in surplus.,author seed,draft
+C021,level,enough,umanay,,sapat,,,adjective,Level 1 (Medium): the nutrient is adequate.,author seed,draft
+C022,fertilizer,fertilizer,abono,abonuan|inabonuan|agabono,pataba,,,noun,Material added to soil to supply nutrients.,intents corpus,draft
+C023,fertilizer,compost,compost,kompos,kompost,,,noun,Decomposed organic waste used to improve soil.,intents corpus,draft
+C024,fertilizer,manure,takki,,dumi ng hayop,,,noun,Animal dung used as organic fertilizer.,author seed,draft
+C025,fertilizer,wood ash,dapo,,abo,,,noun,Ash from burnt wood; a source of potassium.,intents corpus,draft
+C026,fertilizer,urea,urea,,urea,,,noun,A common nitrogen fertilizer.,intents corpus,draft
+C027,fertilizer,bone meal,bone meal,,,,,noun,Ground animal bones; a source of phosphorus.,intents corpus,draft
+C028,fertilizer,rock phosphate,rock phosphate,,,,,noun,Ground phosphate rock; a slow-release phosphorus source.,intents corpus,draft
+C029,fertilizer,potash,potash,,,,,noun,Potassium-rich fertilizer.,intents corpus,draft
+C030,fertilizer,legumes,legumes,,legumbre,,,noun,"Plants such as beans and peas that add nitrogen to soil.",intents corpus,draft
+C031,plant,plant,mula,agmula|imula|inmula|panagmula|mulam,halaman,,,noun,A plant or crop; agmula = to plant.,intents corpus,draft
+C032,plant,harvest,apit,agapit|panagapit|naapit,ani,,,noun,The crop gathered; agapit = to harvest.,user log,draft
+C033,plant,leaf,bulong,,dahon,,,noun,,author seed,draft
+C034,plant,root,ramut,,ugat,,,noun,,intents corpus,draft
+C035,plant,flower,sabong,,bulaklak,,,noun,,intents corpus,draft
+C036,plant,seed,bukel,,buto,,,noun,,author seed,draft
+C037,plant,rice,pagay,,palay,,,noun,Rice plant or unhusked rice.,author seed,draft
+C038,plant,corn,mais,,mais,,,noun,,author seed,draft
+C039,plant,vegetables,nateng,,gulay,,,noun,,author seed,draft
+C040,plant,weeds,ruot,,damo,,,noun,,author seed,draft
+C041,farm,field,talon,taltalon,bukid,,,noun,A farm field.,author seed,draft
+C042,farm,farmer,mannalon,,magsasaka,,,noun,,author seed,draft
+C043,farm,water,danum,,tubig,,,noun,,intents corpus,draft
+C044,farm,worm,igges,,bulate,,,noun,Earthworms are a sign of healthy soil.,author seed,draft
+C045,scan,picture,ladawan,,larawan,,,noun,,intents corpus,draft
+C046,scan,light,lawag,,liwanag,,,noun,,intents corpus,draft
+C047,scan,shadow,anino,,anino,,,noun,,intents corpus,draft
+C048,scan,paper,papel,,papel,,,noun,Scan soil on white paper for best accuracy.,intents corpus,draft
+C049,scan,lab test,lab test,,pagsusuri sa laboratoryo,,,noun,A chemical soil test done in a laboratory; more accurate than a photo scan.,intents corpus,draft
+C050,ai,XGBoost,XGBoost,,,,,noun,A gradient-boosted decision tree model; one of the three models in the SoilScan stack.,thesis,draft
+C051,ai,SVM,SVM,,,,,noun,Support Vector Machine; the colour-only model in the SoilScan stack.,thesis,draft
+C052,ai,CNN,CNN,,,,,noun,Convolutional Neural Network; learns visual patterns from images.,thesis,draft
+C053,ai,Delta E,Delta E,,,,,noun,A measure of colour difference; used to show colour shift between paper and container scans.,thesis,draft
+C100,function,what,ania,anya|aniat|ania ngay,ano,,,pronoun,,intents corpus,draft
+C101,function,how,kasano,kasanu|casano,paano,,,adverb,,intents corpus,draft
+C102,function,why,apay,apai,bakit,,,adverb,,intents corpus,draft
+C103,function,if,no,nu,kung,,,conjunction,,user log,draft
+C104,function,this,daytoy,daytuy|daituy,ito,,,pronoun,,intents corpus,draft
+C105,function,or,wenno,wennu|weno,o,,,conjunction,,intents corpus,draft
+C106,function,use,usaren,usarek|usarem|agusar|inusar|usar,gamitin,,,verb,,user log,draft
+C107,function,none,awan,awanen,wala,,,adverb,,user log,draft

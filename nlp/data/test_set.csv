@@ -1,0 +1,55 @@
+text,expected,lang,source
+how do they know the npk of its low?,npk_levels,en,user_log
+whats apit,glossary,en,user_log
+anya usarek no awan ti phosporus ko,fertilizer_guidance,il,user_log
+anya mabalin ko nga usaren nu awan ti bone meal,fertilizer_guidance,il,user_log
+what is soil,glossary,en,user_log
+can you translate what you said to english please,none,en,user_log
+good afternoon po,greeting,en,paraphrase
+hello agribot,greeting,en,paraphrase
+Magandang umaga,greeting,fil,paraphrase
+ok thank you very much,goodbye,en,paraphrase
+salamat po sa tulong,goodbye,fil,paraphrase
+how reliable are the predictions,ai_accuracy,en,paraphrase
+gaano ka-accurate ang scan,ai_accuracy,fil,paraphrase
+Kasanu ti kinatama ti AI?,ai_accuracy,il,paraphrase
+can I take the photo inside a bowl,scanning_method,en,paraphrase
+what's the best lighting for scanning,scanning_method,en,paraphrase
+Paano kunan ng litrato ang lupa,scanning_method,fil,paraphrase
+Kasanu ti panagala ti ladawan?,scanning_method,il,paraphrase
+what does potassium do for plants,explain_npk,en,paraphrase
+Ania ti pakausaran ti phosphorus?,explain_npk,il,paraphrase
+my soil is very dark is that good,soil_color_dark,en,paraphrase
+bakit maitim ang lupa ko,soil_color_dark,fil,paraphrase
+Apay a nangisit unay ti dagak?,soil_color_dark,il,paraphrase
+why is my soil reddish brown,soil_color_red,en,paraphrase
+pulang lupa ano ibig sabihin,soil_color_red,fil,paraphrase
+Apay nalabaga ti dagak?,soil_color_red,il,paraphrase
+what should I put if my nitrogen is low,fertilizer_guidance,en,paraphrase
+anong pataba ang maganda sa gulay,fertilizer_guidance,fil,paraphrase
+Ania ti abono nga usarek?,fertilizer_guidance,il,paraphrase
+what does 0 mean in the result,npk_levels,en,paraphrase
+what is medium level,npk_levels,en,paraphrase
+Ania ti kayat a sawen ti high?,npk_levels,il,paraphrase
+how does the scanner figure out the nutrients,ai_process,en,paraphrase
+anong algorithm ang ginamit,ai_process,fil,paraphrase
+Kasano ti panagtrabaho ti AI?,ai_process,il,paraphrase
+is soil color related to nitrogen,color_correlation,en,paraphrase
+does lighter soil have less nutrients,color_correlation,en,paraphrase
+will it work with my old phone camera,ai_limitations,en,paraphrase
+does this replace soil laboratory testing,ai_limitations,en,paraphrase
+Pwede bang hindi na mag lab test?,ai_limitations,fil,paraphrase
+what does my scan mean,my_scan_result,en,paraphrase
+explain my result please,my_scan_result,en,paraphrase
+Ilawlawag mo man ti resultak,my_scan_result,il,paraphrase
+what is pagay,glossary,en,paraphrase
+ania ti talon,glossary,il,paraphrase
+meaning of takki,glossary,en,paraphrase
+what's the weather tomorrow,none,en,paraphrase
+who is the mayor of baguio,none,en,paraphrase
+tell me a joke,none,en,paraphrase
+magkano ang bigas ngayon,none,fil,paraphrase
+how much is a kilo of cabbage,none,en,paraphrase
+what type of soil is in this picture,describe_soil,en,paraphrase
+ano itsura ng lupa ko,describe_soil,fil,paraphrase
+can you check my soil,describe_soil,en,paraphrase

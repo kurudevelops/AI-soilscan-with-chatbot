@@ -1,0 +1,514 @@
+Patterns: 19 | photos used: 1529
+photos per pattern: 002=31, 010=15, 012=55, 022=20, 100=100, 101=100, 102=98, 110=100, 111=69, 112=95, 120=100, 121=95, 122=100, 201=101, 202=105, 211=100, 212=77, 221=102, 222=66
+
+== Source camera per pattern (a pattern shot on a single phone can be confounded with that phone) ==
+pattern  camera                                
+002      Apple iPhone 15                            31
+010      Apple iPhone 15                            15
+012      INFINIX MOBILITY LIMITED Infinix X6811     55
+022      Apple iPhone 15                            10
+         INFINIX MOBILITY LIMITED Infinix X6811     10
+100      Apple iPhone 15                           100
+101      no-EXIF/1784311                            55
+         no-EXIF/IMG_202                            45
+102      no-EXIF/IMG_202                            98
+110      Apple iPhone 15                           100
+111      Apple iPhone 15                            64
+         INFINIX MOBILITY LIMITED Infinix X6811      5
+112      no-EXIF/1784311                            81
+         no-EXIF/1784312                            14
+120      samsung SM-A715F                          100
+121      Apple iPhone 15                            50
+         INFINIX MOBILITY LIMITED Infinix X6811     45
+122      no-EXIF/1784311                            50
+         no-EXIF/IMG_202                            50
+201      samsung SM-A715F                          101
+202      Apple iPhone 15                            45
+         INFINIX MOBILITY LIMITED Infinix X6811     60
+211      samsung SM-A715F                          100
+212      Apple iPhone 15                            45
+         INFINIX MOBILITY LIMITED Infinix X6811     32
+221      Apple iPhone 15                           102
+222      Apple iPhone 15                            45
+         INFINIX MOBILITY LIMITED Infinix X6811     21
+
+== Background mode per pattern (paper vs container mix) ==
+mode     container  paper
+pattern                  
+002             10     21
+010              6      9
+012             26     29
+022              5     15
+100             24     76
+101              8     92
+102              2     96
+110             56     44
+111             29     40
+112             23     72
+120             17     83
+121             43     52
+122             12     88
+201             16     85
+202             46     59
+211             30     70
+212             37     40
+221             30     72
+222             40     26
+
+== Within-pattern Paper vs Container shift (for mixed folders) ==
+002: dE2000(paper vs container)=2.83 | dL=+1.2, da=+0.9, db=+4.7 (n_paper=21, n_container=10)
+010: dE2000(paper vs container)=1.94 | dL=-0.2, da=+0.4, db=+3.0 (n_paper=9, n_container=6)
+012: dE2000(paper vs container)=1.82 | dL=+2.0, da=+1.5, db=+1.6 (n_paper=29, n_container=26)
+022: dE2000(paper vs container)=2.06 | dL=+0.5, da=+2.5, db=+4.0 (n_paper=15, n_container=5)
+100: dE2000(paper vs container)=2.53 | dL=-3.2, da=-0.6, db=-0.1 (n_paper=76, n_container=24)
+101: dE2000(paper vs container)=6.97 | dL=+8.3, da=+0.6, db=+1.5 (n_paper=92, n_container=8)
+102: dE2000(paper vs container)=3.51 | dL=-5.3, da=-0.2, db=-0.8 (n_paper=96, n_container=2)
+110: dE2000(paper vs container)=0.69 | dL=+0.4, da=+0.4, db=+1.2 (n_paper=44, n_container=56)
+111: dE2000(paper vs container)=2.02 | dL=-1.7, da=+1.4, db=+2.7 (n_paper=40, n_container=29)
+112: dE2000(paper vs container)=2.03 | dL=-1.9, da=-1.2, db=-1.2 (n_paper=72, n_container=23)
+120: dE2000(paper vs container)=4.42 | dL=+4.6, da=-0.1, db=+3.5 (n_paper=83, n_container=17)
+121: dE2000(paper vs container)=2.48 | dL=+1.3, da=+2.1, db=+4.6 (n_paper=52, n_container=43)
+122: dE2000(paper vs container)=4.05 | dL=+5.3, da=+1.2, db=+1.3 (n_paper=88, n_container=12)
+201: dE2000(paper vs container)=0.80 | dL=-1.1, da=-0.1, db=-0.3 (n_paper=85, n_container=16)
+202: dE2000(paper vs container)=1.32 | dL=+0.6, da=+1.0, db=+2.3 (n_paper=59, n_container=46)
+211: dE2000(paper vs container)=2.26 | dL=+2.6, da=+0.7, db=+2.1 (n_paper=70, n_container=30)
+212: dE2000(paper vs container)=1.30 | dL=+0.3, da=-1.2, db=+0.5 (n_paper=40, n_container=37)
+221: dE2000(paper vs container)=0.77 | dL=-1.0, da=-0.1, db=+0.0 (n_paper=72, n_container=30)
+222: dE2000(paper vs container)=1.80 | dL=+0.1, da=+2.2, db=+3.1 (n_paper=26, n_container=40)
+
+== Pattern pairs whose L,a,b ranges ALL overlap ==
+201 vs 211: dE2000=0.71 mahalanobis=0.44
+121 vs 222: dE2000=0.77 mahalanobis=0.35
+110 vs 111: dE2000=0.79 mahalanobis=0.25
+022 vs 121: dE2000=1.40 mahalanobis=0.80
+022 vs 222: dE2000=1.49 mahalanobis=1.11
+100 vs 221: dE2000=1.91 mahalanobis=0.52
+002 vs 010: dE2000=2.11 mahalanobis=0.61
+010 vs 102: dE2000=2.16 mahalanobis=0.48
+111 vs 121: dE2000=2.18 mahalanobis=1.34
+111 vs 222: dE2000=2.34 mahalanobis=1.50
+022 vs 111: dE2000=2.37 mahalanobis=1.28
+002 vs 212: dE2000=2.38 mahalanobis=1.05
+110 vs 222: dE2000=2.45 mahalanobis=1.52
+202 vs 211: dE2000=2.51 mahalanobis=1.56
+110 vs 121: dE2000=2.52 mahalanobis=1.41
+022 vs 110: dE2000=2.53 mahalanobis=1.44
+100 vs 101: dE2000=2.57 mahalanobis=1.61
+122 vs 201: dE2000=2.70 mahalanobis=0.77
+122 vs 211: dE2000=2.82 mahalanobis=1.12
+002 vs 202: dE2000=2.83 mahalanobis=1.28
+202 vs 212: dE2000=2.84 mahalanobis=0.80
+010 vs 212: dE2000=3.13 mahalanobis=1.44
+201 vs 202: dE2000=3.21 mahalanobis=2.00
+002 vs 122: dE2000=3.39 mahalanobis=2.06
+002 vs 211: dE2000=3.41 mahalanobis=1.36
+122 vs 212: dE2000=3.43 mahalanobis=2.02
+002 vs 201: dE2000=3.84 mahalanobis=1.67
+101 vs 221: dE2000=3.88 mahalanobis=2.03
+100 vs 111: dE2000=3.91 mahalanobis=1.82
+211 vs 212: dE2000=3.92 mahalanobis=1.21
+211 vs 221: dE2000=3.93 mahalanobis=1.88
+010 vs 122: dE2000=4.01 mahalanobis=1.97
+102 vs 212: dE2000=4.02 mahalanobis=1.39
+002 vs 102: dE2000=4.06 mahalanobis=0.84
+012 vs 121: dE2000=4.10 mahalanobis=2.28
+201 vs 221: dE2000=4.12 mahalanobis=2.17
+122 vs 202: dE2000=4.22 mahalanobis=2.60
+100 vs 110: dE2000=4.26 mahalanobis=1.67
+202 vs 221: dE2000=4.30 mahalanobis=1.61
+201 vs 212: dE2000=4.42 mahalanobis=1.60
+012 vs 222: dE2000=4.49 mahalanobis=2.22
+100 vs 121: dE2000=4.56 mahalanobis=2.06
+002 vs 221: dE2000=4.75 mahalanobis=1.06
+022 vs 120: dE2000=4.76 mahalanobis=1.54
+100 vs 222: dE2000=4.78 mahalanobis=1.92
+010 vs 202: dE2000=4.80 mahalanobis=1.85
+120 vs 222: dE2000=4.88 mahalanobis=1.06
+101 vs 201: dE2000=4.92 mahalanobis=1.51
+012 vs 022: dE2000=4.93 mahalanobis=2.65
+100 vs 201: dE2000=5.04 mahalanobis=2.05
+100 vs 211: dE2000=5.05 mahalanobis=1.85
+101 vs 222: dE2000=5.06 mahalanobis=2.63
+101 vs 121: dE2000=5.13 mahalanobis=2.91
+111 vs 221: dE2000=5.18 mahalanobis=1.62
+010 vs 211: dE2000=5.19 mahalanobis=1.61
+101 vs 111: dE2000=5.22 mahalanobis=3.24
+101 vs 211: dE2000=5.28 mahalanobis=1.70
+101 vs 110: dE2000=5.34 mahalanobis=3.09
+102 vs 122: dE2000=5.45 mahalanobis=2.17
+010 vs 201: dE2000=5.48 mahalanobis=1.80
+120 vs 121: dE2000=5.51 mahalanobis=1.21
+110 vs 120: dE2000=5.64 mahalanobis=2.28
+022 vs 100: dE2000=5.67 mahalanobis=2.63
+121 vs 221: dE2000=5.68 mahalanobis=1.98
+110 vs 221: dE2000=5.70 mahalanobis=1.53
+012 vs 211: dE2000=5.82 mahalanobis=2.48
+012 vs 201: dE2000=5.84 mahalanobis=2.60
+100 vs 202: dE2000=5.92 mahalanobis=1.95
+012 vs 111: dE2000=6.04 mahalanobis=3.60
+221 vs 222: dE2000=6.09 mahalanobis=1.92
+111 vs 120: dE2000=6.13 mahalanobis=2.28
+122 vs 221: dE2000=6.15 mahalanobis=2.72
+102 vs 202: dE2000=6.38 mahalanobis=1.88
+022 vs 101: dE2000=6.38 mahalanobis=3.67
+212 vs 221: dE2000=6.49 mahalanobis=1.85
+002 vs 100: dE2000=6.51 mahalanobis=1.34
+012 vs 202: dE2000=6.53 mahalanobis=2.66
+012 vs 110: dE2000=6.54 mahalanobis=3.68
+012 vs 101: dE2000=6.55 mahalanobis=3.75
+010 vs 221: dE2000=6.57 mahalanobis=1.45
+022 vs 221: dE2000=6.79 mahalanobis=2.47
+102 vs 211: dE2000=7.04 mahalanobis=1.85
+101 vs 202: dE2000=7.04 mahalanobis=2.86
+112 vs 120: dE2000=7.06 mahalanobis=4.26
+101 vs 122: dE2000=7.07 mahalanobis=1.74
+121 vs 211: dE2000=7.16 mahalanobis=2.10
+121 vs 201: dE2000=7.16 mahalanobis=2.43
+101 vs 112: dE2000=7.23 mahalanobis=1.85
+100 vs 122: dE2000=7.33 mahalanobis=2.59
+102 vs 201: dE2000=7.34 mahalanobis=2.06
+002 vs 101: dE2000=7.41 mahalanobis=2.11
+201 vs 222: dE2000=7.54 mahalanobis=2.21
+211 vs 222: dE2000=7.59 mahalanobis=1.92
+110 vs 112: dE2000=7.63 mahalanobis=4.40
+111 vs 211: dE2000=7.78 mahalanobis=2.84
+121 vs 202: dE2000=7.80 mahalanobis=1.52
+112 vs 222: dE2000=7.83 mahalanobis=4.07
+111 vs 201: dE2000=7.86 mahalanobis=3.19
+111 vs 202: dE2000=8.16 mahalanobis=1.92
+012 vs 122: dE2000=8.19 mahalanobis=3.10
+100 vs 212: dE2000=8.19 mahalanobis=2.13
+012 vs 120: dE2000=8.19 mahalanobis=2.06
+111 vs 112: dE2000=8.26 mahalanobis=4.61
+010 vs 100: dE2000=8.26 mahalanobis=1.63
+110 vs 211: dE2000=8.37 mahalanobis=2.82
+110 vs 201: dE2000=8.40 mahalanobis=3.15
+202 vs 222: dE2000=8.40 mahalanobis=1.62
+022 vs 211: dE2000=8.45 mahalanobis=2.86
+022 vs 201: dE2000=8.49 mahalanobis=3.21
+112 vs 121: dE2000=8.51 mahalanobis=4.39
+100 vs 112: dE2000=8.63 mahalanobis=3.11
+102 vs 221: dE2000=8.66 mahalanobis=1.79
+022 vs 112: dE2000=8.80 mahalanobis=5.08
+012 vs 212: dE2000=8.82 mahalanobis=2.76
+101 vs 120: dE2000=8.83 mahalanobis=3.15
+110 vs 202: dE2000=8.87 mahalanobis=2.03
+022 vs 202: dE2000=8.89 mahalanobis=1.94
+101 vs 212: dE2000=8.93 mahalanobis=2.68
+010 vs 101: dE2000=8.95 mahalanobis=2.08
+100 vs 120: dE2000=9.13 mahalanobis=2.79
+002 vs 121: dE2000=9.66 mahalanobis=2.34
+002 vs 111: dE2000=9.68 mahalanobis=2.39
+121 vs 122: dE2000=9.85 mahalanobis=3.19
+002 vs 222: dE2000=10.16 mahalanobis=2.29
+122 vs 222: dE2000=10.22 mahalanobis=2.98
+002 vs 110: dE2000=10.29 mahalanobis=2.38
+100 vs 102: dE2000=10.40 mahalanobis=2.05
+111 vs 122: dE2000=10.48 mahalanobis=3.90
+112 vs 221: dE2000=10.48 mahalanobis=3.61
+121 vs 212: dE2000=10.50 mahalanobis=2.15
+120 vs 221: dE2000=10.73 mahalanobis=2.90
+002 vs 022: dE2000=10.84 mahalanobis=2.91
+111 vs 212: dE2000=10.89 mahalanobis=2.64
+110 vs 122: dE2000=11.02 mahalanobis=3.86
+212 vs 222: dE2000=11.06 mahalanobis=2.16
+101 vs 102: dE2000=11.08 mahalanobis=2.54
+022 vs 122: dE2000=11.18 mahalanobis=3.96
+012 vs 112: dE2000=11.30 mahalanobis=5.14
+110 vs 212: dE2000=11.56 mahalanobis=2.71
+010 vs 111: dE2000=11.64 mahalanobis=2.94
+022 vs 212: dE2000=11.64 mahalanobis=2.68
+010 vs 121: dE2000=11.68 mahalanobis=2.92
+112 vs 201: dE2000=11.99 mahalanobis=3.22
+120 vs 201: dE2000=12.11 mahalanobis=2.81
+010 vs 222: dE2000=12.15 mahalanobis=2.84
+120 vs 211: dE2000=12.26 mahalanobis=2.63
+112 vs 211: dE2000=12.39 mahalanobis=3.48
+010 vs 022: dE2000=12.88 mahalanobis=3.51
+120 vs 202: dE2000=13.23 mahalanobis=2.61
+102 vs 111: dE2000=13.68 mahalanobis=3.16
+102 vs 121: dE2000=13.68 mahalanobis=3.14
+112 vs 122: dE2000=14.03 mahalanobis=3.26
+112 vs 202: dE2000=14.07 mahalanobis=4.66
+102 vs 222: dE2000=14.18 mahalanobis=3.11
+102 vs 110: dE2000=14.28 mahalanobis=3.16
+002 vs 112: dE2000=14.52 mahalanobis=3.90
+120 vs 122: dE2000=14.71 mahalanobis=3.53
+022 vs 102: dE2000=14.85 mahalanobis=3.69
+002 vs 120: dE2000=14.94 mahalanobis=3.29
+120 vs 212: dE2000=15.83 mahalanobis=3.08
+010 vs 112: dE2000=15.93 mahalanobis=3.80
+112 vs 212: dE2000=16.09 mahalanobis=4.53
+010 vs 120: dE2000=16.86 mahalanobis=3.81
+102 vs 112: dE2000=18.02 mahalanobis=4.26
+102 vs 120: dE2000=18.90 mahalanobis=4.09
+
+== Pairs overlapping on a*,b* only (ignoring L) ==
+201 vs 211: dE2000=0.71
+121 vs 222: dE2000=0.77
+110 vs 111: dE2000=0.79
+022 vs 121: dE2000=1.40
+022 vs 222: dE2000=1.49
+100 vs 221: dE2000=1.91
+002 vs 010: dE2000=2.11
+010 vs 102: dE2000=2.16
+111 vs 121: dE2000=2.18
+111 vs 222: dE2000=2.34
+022 vs 111: dE2000=2.37
+002 vs 212: dE2000=2.38
+110 vs 222: dE2000=2.45
+202 vs 211: dE2000=2.51
+110 vs 121: dE2000=2.52
+022 vs 110: dE2000=2.53
+100 vs 101: dE2000=2.57
+122 vs 201: dE2000=2.70
+122 vs 211: dE2000=2.82
+002 vs 202: dE2000=2.83
+202 vs 212: dE2000=2.84
+010 vs 212: dE2000=3.13
+201 vs 202: dE2000=3.21
+002 vs 122: dE2000=3.39
+002 vs 211: dE2000=3.41
+122 vs 212: dE2000=3.43
+002 vs 201: dE2000=3.84
+101 vs 221: dE2000=3.88
+100 vs 111: dE2000=3.91
+211 vs 212: dE2000=3.92
+211 vs 221: dE2000=3.93
+010 vs 122: dE2000=4.01
+102 vs 212: dE2000=4.02
+002 vs 102: dE2000=4.06
+012 vs 121: dE2000=4.10
+201 vs 221: dE2000=4.12
+122 vs 202: dE2000=4.22
+100 vs 110: dE2000=4.26
+202 vs 221: dE2000=4.30
+201 vs 212: dE2000=4.42
+012 vs 222: dE2000=4.49
+100 vs 121: dE2000=4.56
+002 vs 221: dE2000=4.75
+022 vs 120: dE2000=4.76
+100 vs 222: dE2000=4.78
+010 vs 202: dE2000=4.80
+120 vs 222: dE2000=4.88
+101 vs 201: dE2000=4.92
+012 vs 022: dE2000=4.93
+100 vs 201: dE2000=5.04
+100 vs 211: dE2000=5.05
+101 vs 222: dE2000=5.06
+101 vs 121: dE2000=5.13
+111 vs 221: dE2000=5.18
+010 vs 211: dE2000=5.19
+101 vs 111: dE2000=5.22
+101 vs 211: dE2000=5.28
+101 vs 110: dE2000=5.34
+102 vs 122: dE2000=5.45
+010 vs 201: dE2000=5.48
+120 vs 121: dE2000=5.51
+110 vs 120: dE2000=5.64
+022 vs 100: dE2000=5.67
+121 vs 221: dE2000=5.68
+110 vs 221: dE2000=5.70
+012 vs 211: dE2000=5.82
+012 vs 201: dE2000=5.84
+100 vs 202: dE2000=5.92
+012 vs 111: dE2000=6.04
+221 vs 222: dE2000=6.09
+111 vs 120: dE2000=6.13
+122 vs 221: dE2000=6.15
+102 vs 202: dE2000=6.38
+022 vs 101: dE2000=6.38
+212 vs 221: dE2000=6.49
+002 vs 100: dE2000=6.51
+012 vs 202: dE2000=6.53
+012 vs 110: dE2000=6.54
+012 vs 101: dE2000=6.55
+010 vs 221: dE2000=6.57
+022 vs 221: dE2000=6.79
+102 vs 211: dE2000=7.04
+101 vs 202: dE2000=7.04
+112 vs 120: dE2000=7.06
+101 vs 122: dE2000=7.07
+121 vs 211: dE2000=7.16
+121 vs 201: dE2000=7.16
+101 vs 112: dE2000=7.23
+100 vs 122: dE2000=7.33
+102 vs 201: dE2000=7.34
+002 vs 101: dE2000=7.41
+201 vs 222: dE2000=7.54
+211 vs 222: dE2000=7.59
+110 vs 112: dE2000=7.63
+111 vs 211: dE2000=7.78
+121 vs 202: dE2000=7.80
+112 vs 222: dE2000=7.83
+111 vs 201: dE2000=7.86
+111 vs 202: dE2000=8.16
+012 vs 122: dE2000=8.19
+100 vs 212: dE2000=8.19
+012 vs 120: dE2000=8.19
+111 vs 112: dE2000=8.26
+010 vs 100: dE2000=8.26
+110 vs 211: dE2000=8.37
+110 vs 201: dE2000=8.40
+202 vs 222: dE2000=8.40
+022 vs 211: dE2000=8.45
+022 vs 201: dE2000=8.49
+112 vs 121: dE2000=8.51
+100 vs 112: dE2000=8.63
+102 vs 221: dE2000=8.66
+022 vs 112: dE2000=8.80
+012 vs 212: dE2000=8.82
+101 vs 120: dE2000=8.83
+110 vs 202: dE2000=8.87
+022 vs 202: dE2000=8.89
+101 vs 212: dE2000=8.93
+010 vs 101: dE2000=8.95
+100 vs 120: dE2000=9.13
+002 vs 121: dE2000=9.66
+002 vs 111: dE2000=9.68
+121 vs 122: dE2000=9.85
+002 vs 222: dE2000=10.16
+122 vs 222: dE2000=10.22
+002 vs 110: dE2000=10.29
+100 vs 102: dE2000=10.40
+111 vs 122: dE2000=10.48
+112 vs 221: dE2000=10.48
+121 vs 212: dE2000=10.50
+120 vs 221: dE2000=10.73
+002 vs 022: dE2000=10.84
+111 vs 212: dE2000=10.89
+110 vs 122: dE2000=11.02
+212 vs 222: dE2000=11.06
+101 vs 102: dE2000=11.08
+022 vs 122: dE2000=11.18
+012 vs 112: dE2000=11.30
+110 vs 212: dE2000=11.56
+010 vs 111: dE2000=11.64
+022 vs 212: dE2000=11.64
+010 vs 121: dE2000=11.68
+112 vs 201: dE2000=11.99
+120 vs 201: dE2000=12.11
+010 vs 222: dE2000=12.15
+120 vs 211: dE2000=12.26
+112 vs 211: dE2000=12.39
+010 vs 022: dE2000=12.88
+120 vs 202: dE2000=13.23
+102 vs 111: dE2000=13.68
+102 vs 121: dE2000=13.68
+112 vs 122: dE2000=14.03
+112 vs 202: dE2000=14.07
+102 vs 222: dE2000=14.18
+102 vs 110: dE2000=14.28
+002 vs 112: dE2000=14.52
+120 vs 122: dE2000=14.71
+022 vs 102: dE2000=14.85
+002 vs 120: dE2000=14.94
+120 vs 212: dE2000=15.83
+010 vs 112: dE2000=15.93
+112 vs 212: dE2000=16.09
+010 vs 120: dE2000=16.86
+102 vs 112: dE2000=18.02
+102 vs 120: dE2000=18.90
+
+== 20 closest pattern pairs (dE2000 < ~2.3 is barely noticeable) ==
+201 vs 211: 0.71
+121 vs 222: 0.77
+110 vs 111: 0.79
+022 vs 121: 1.40
+022 vs 222: 1.49
+100 vs 221: 1.91
+002 vs 010: 2.11
+010 vs 102: 2.16
+111 vs 121: 2.18
+111 vs 222: 2.34
+022 vs 111: 2.37
+002 vs 212: 2.38
+110 vs 222: 2.45
+202 vs 211: 2.51
+110 vs 121: 2.52
+022 vs 110: 2.53
+100 vs 101: 2.57
+122 vs 201: 2.70
+122 vs 211: 2.82
+002 vs 202: 2.83
+
+== Leave-one-out SVM, identify the pattern from L,a,b ==
+accuracy=0.578  macro-F1=0.534  (chance ~ 0.05)
+              precision    recall  f1-score   support
+
+         002       0.37      0.61      0.46        31
+         010       0.19      0.73      0.30        15
+         012       0.46      0.56      0.50        55
+         022       0.20      0.65      0.31        20
+         100       0.57      0.62      0.59       100
+         101       0.57      0.65      0.61       100
+         102       0.69      0.67      0.68        98
+         110       0.60      0.44      0.51       100
+         111       0.27      0.17      0.21        69
+         112       0.87      0.62      0.72        95
+         120       0.70      0.85      0.77       100
+         121       0.45      0.16      0.23        95
+         122       0.77      0.83      0.80       100
+         201       0.65      0.77      0.71       101
+         202       0.76      0.45      0.56       105
+         211       0.57      0.40      0.47       100
+         212       0.59      0.43      0.50        77
+         221       0.60      0.83      0.70       102
+         222       0.51      0.53      0.52        66
+
+    accuracy                           0.58      1529
+   macro avg       0.55      0.58      0.53      1529
+weighted avg       0.60      0.58      0.57      1529
+
+most confused (count, true, predicted): [(29, np.str_('211'), np.str_('201')), (22, np.str_('112'), np.str_('101')), (20, np.str_('121'), np.str_('012')), (18, np.str_('202'), np.str_('212')), (17, np.str_('121'), np.str_('022')), (17, np.str_('101'), np.str_('010')), (14, np.str_('111'), np.str_('110')), (14, np.str_('110'), np.str_('022')), (13, np.str_('212'), np.str_('002')), (13, np.str_('102'), np.str_('010')), (12, np.str_('201'), np.str_('211')), (11, np.str_('221'), np.str_('100'))]
+
+== Leave-one-out SVM, identify the pattern from a,b only (ignores brightness) ==
+accuracy=0.421  macro-F1=0.363  (chance ~ 0.05)
+              precision    recall  f1-score   support
+
+         002       0.18      0.61      0.27        31
+         010       0.15      0.73      0.25        15
+         012       0.37      0.35      0.36        55
+         022       0.19      0.65      0.30        20
+         100       0.38      0.28      0.32       100
+         101       0.45      0.57      0.50       100
+         102       0.54      0.65      0.59        98
+         110       0.58      0.30      0.39       100
+         111       0.19      0.13      0.15        69
+         112       0.54      0.14      0.22        95
+         120       0.57      0.82      0.67       100
+         121       0.41      0.07      0.12        95
+         122       0.65      0.60      0.62       100
+         201       0.48      0.79      0.60       101
+         202       0.44      0.23      0.30       105
+         211       0.27      0.09      0.14       100
+         212       0.11      0.03      0.04        77
+         221       0.45      0.82      0.58       102
+         222       0.45      0.48      0.47        66
+
+    accuracy                           0.42      1529
+   macro avg       0.39      0.44      0.36      1529
+weighted avg       0.43      0.42      0.39      1529
+
+most confused (count, true, predicted): [(46, np.str_('211'), np.str_('201')), (26, np.str_('100'), np.str_('221')), (23, np.str_('202'), np.str_('221')), (22, np.str_('110'), np.str_('111')), (21, np.str_('212'), np.str_('221')), (21, np.str_('012'), np.str_('120')), (20, np.str_('121'), np.str_('022')), (19, np.str_('112'), np.str_('101')), (19, np.str_('101'), np.str_('010')), (17, np.str_('212'), np.str_('122')), (16, np.str_('212'), np.str_('002')), (16, np.str_('202'), np.str_('002'))]
+
+== Does Lab colour track each nutrient level? (Spearman, photo level) ==
+N vs L*: rho=-0.24 (p=5.37e-22)
+N vs a*: rho=+0.01 (p=0.837)
+N vs b*: rho=-0.09 (p=0.000298)
+P vs L*: rho=+0.27 (p=7.44e-27)
+P vs a*: rho=+0.22 (p=1.3e-18)
+P vs b*: rho=+0.33 (p=4.42e-41)
+K vs L*: rho=-0.30 (p=2.15e-32)
+K vs a*: rho=+0.06 (p=0.0122)
+K vs b*: rho=-0.28 (p=2.23e-29)
+
+== Predict each nutrient level from L,a,b, leaving out WHOLE patterns (honest test) ==
+N: accuracy=0.509 vs always-guess-majority=0.560
+P: accuracy=0.251 vs always-guess-majority=0.350
+K: accuracy=0.361 vs always-guess-majority=0.423
+
+Colour mainly reflects organic matter, moisture and iron; a colour difference between patterns is not
+proof it is caused by N, P or K. Treat these as evidence of separability, not of causation.
+
+Note: with ~5 photos per pattern the ranges understate real variation. Treat results as preliminary.
